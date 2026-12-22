@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-20T02:09:30.162+11:00
-modified: 2026-12-22T17:58:54.374+11:00
+modified: 2026-12-22T18:11:43.706+11:00
 ---
 
 **Health**: 29,493,000 (40,000,000 Challenge Mode)
@@ -57,5 +57,3 @@ Splits 1 & 2: bait the first green on split marker 1. Don’t be late – Rigom 
 ![[Assets/Pasted image 20261220021333.png]]
 
 P2 & P3: if the split was fast, start on marker 1 to bait the first green. If there is already a spear there from a slow or mispositioned split phase, start on marker 2. At 33%, move to split marker 1 immediately.
-
----
