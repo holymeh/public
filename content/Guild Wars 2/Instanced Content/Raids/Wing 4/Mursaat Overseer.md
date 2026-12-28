@@ -1,11 +1,11 @@
 ---
 publish: true
 created: 2026-12-20T01:40:43.900+11:00
-modified: 2026-12-22T18:11:58.043+11:00
+modified: 2026-12-23T09:53:20.972+11:00
 ---
 
 **Health**: 22,021,440 (30,000,000 Challenge Mode).
-**Enrage**: 6 minutes - increases damage dealt by 200%. Unable to Claim back tiles.
+**Enrage**: 6 minutes - 200% increased damage. Unable to Claim back tiles.
 **Fixation**: Player with Claim.
 
 **Mechanics**
