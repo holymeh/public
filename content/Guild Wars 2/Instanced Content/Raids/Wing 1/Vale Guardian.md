@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-28T22:59:56.263+11:00
-modified: 2026-12-28T23:42:24.955+11:00
+modified: 2026-12-28T23:45:37.589+11:00
 ---
 
 **Health**: 22,021,440
@@ -13,7 +13,6 @@ modified: 2026-12-28T23:42:24.955+11:00
 - Unstable Magic Spike (blues) - 8 second recharge, 2s activation time. High priority. Cannot be cast while Vale Guardian has a defiance bar. Targets the closest 3/6/9 players/pets in P1/2/3. Block or invuln results in the blue not being spawned. Deals damage and ports affected players to a random location. Dodgeable, blockable, can be invulned, aegis and jumping protects from only one.
 - Distributed Magic (greens) - spawn in the sector Vale Guardian is in. Initially 11s into the fight, then every 15s. Resolves 6s after appearing. Requires at least 4 players inside to greatly mitigate the damage, otherwise deals 80% max health true damage. Can be mitigated with invulnerability or barrier.
 - Seekers (reds) - spawn every 20s in the centre of each sector. In P3, a fourth spawns in the middle of the arena. Lifetime of 20s. Slowly move towards players, procs Magic Pulse once per second on all players within 180 range. Affected by knockbacks, pulls, pushes, immobilise, weakness, chill, cripple and fear.
-- Punch -
 - Magic Storm (P2 onwards) - 30s recharge, 10s duration or ends early if defiance bar (2,000) broken. Spawns multiple ground-targeted lightning orbs. Vale Guardian is stationary during the channel. Greens and blues cannot spawn during the channel.
 - Unstable Pylon - 2,000 true damage per second.
   - P2 - first illuminated sector is green, rotates clockwise every 20s.
