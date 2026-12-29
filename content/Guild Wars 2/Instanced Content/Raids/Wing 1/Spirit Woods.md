@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-29T16:50:30.669+11:00
-modified: 2026-12-29T23:33:30.701+11:00
+modified: 2026-12-29T23:37:27.287+11:00
 ---
 
 **Spirits**
@@ -69,14 +69,3 @@ Green marks are recommended spots to stand to line of sight the Spirits. Pink is
 - Button 5 - up the right staircase, hidden behind a vine wall.
 
 ![[Assets/Pasted image 20261229211739.png]]
-
-**Test**
-test
-
-**test**
-
-- test
-
-**test**
-
-1. test
