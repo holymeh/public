@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-29T16:50:30.669+11:00
-modified: 2026-12-29T23:23:52.243+11:00
+modified: 2026-12-29T23:33:30.701+11:00
 ---
 
 **Spirits**
@@ -33,7 +33,8 @@ modified: 2026-12-29T23:23:52.243+11:00
 - Additional Spirits of each type periodically and randomly spawn, including a champion of any type.
 - There are 2 Adrenal Mushrooms which allow portals to be used between all rifts.
 - The rifts spawn randomly in five locations, and can respawn in the same location.
-  ![[Assets/Pasted image 20261229225016.png]]
+
+![[Assets/Pasted image 20261229225016.png]]
 
 **Champ Room**
 
@@ -68,3 +69,14 @@ Green marks are recommended spots to stand to line of sight the Spirits. Pink is
 - Button 5 - up the right staircase, hidden behind a vine wall.
 
 ![[Assets/Pasted image 20261229211739.png]]
+
+**Test**
+test
+
+**test**
+
+- test
+
+**test**
+
+1. test
