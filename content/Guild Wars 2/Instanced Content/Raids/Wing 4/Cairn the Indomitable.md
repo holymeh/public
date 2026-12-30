@@ -1,12 +1,12 @@
 ---
 publish: true
 created: 2026-12-20T01:40:04.248+11:00
-modified: 2026-12-22T18:12:21.857+11:00
+modified: 2026-12-30T02:13:52.409+11:00
 ---
 
-**Health**: 19,999,998 (unchanged Challenge Mode).
-**Enrage**: 8 minutes - Unseen Burden can no longer be removed or reduced.
-**Fixation**: Furthest player.
+**Health:** 19,999,998 (unchanged Challenge Mode).
+**Enrage:** 8 minutes - Unseen Burden can no longer be removed or reduced.
+**Fixation:** Furthest player.
 
 **Mechanics**
 

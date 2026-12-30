@@ -1,12 +1,12 @@
 ---
 publish: true
 created: 2026-12-20T02:09:38.725+11:00
-modified: 2026-12-24T10:46:09.085+11:00
+modified: 2026-12-30T02:14:03.842+11:00
 ---
 
-**Health**: 35,981,456 (42,000,000 Challenge Mode)\
-**Enrage**: 12 minutes - 200% increased damage.
-**Fixation**: Highest toughness (Deimos), highest precision (Saul).
+**Health:** 35,981,456 (42,000,000 Challenge Mode)\
+**Enrage:** 12 minutes - 200% increased damage.
+**Fixation:** Highest toughness (Deimos), highest precision (Saul).
 
 **Mechanics**
 

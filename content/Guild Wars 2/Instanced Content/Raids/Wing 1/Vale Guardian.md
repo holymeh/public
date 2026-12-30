@@ -1,12 +1,12 @@
 ---
 publish: true
 created: 2026-12-28T22:59:56.263+11:00
-modified: 2026-12-29T16:27:56.752+11:00
+modified: 2026-12-30T02:13:05.904+11:00
 ---
 
-**Health**: 22,021,440
-**Enrage**: 8 minutes - 200% increased damage.
-**Fixation**: Highest toughness.
+**Health:** 22,021,440
+**Enrage:** 8 minutes - 200% increased damage.
+**Fixation:** Highest toughness.
 
 **Mechanics**
 

@@ -1,12 +1,12 @@
 ---
 publish: true
 created: 2026-12-20T02:09:30.162+11:00
-modified: 2026-12-22T18:11:43.706+11:00
+modified: 2026-12-30T02:14:26.225+11:00
 ---
 
-**Health**: 29,493,000 (40,000,000 Challenge Mode)
-**Enrage Timer**: 11 minutes - 500% increased damage.
-**Fixation**: Furthest player after breakbar or phasing.
+**Health:** 29,493,000 (40,000,000 Challenge Mode)
+**Enrage Timer:** 11 minutes - 500% increased damage.
+**Fixation:** Furthest player after breakbar or phasing.
 
 **Mechanics**
 
@@ -23,8 +23,8 @@ modified: 2026-12-22T18:11:43.706+11:00
 
 **Split Phases**
 
-- Upon reaching the 66% health interval, Samarog will become invulnerable and charge into an alcove just outside the spike walls.
-- Guldhem and Rigom will spawn and fixate on the furthest squad member from them. They will refixate every 20s. Guldhem's fixate will have a large yellow diamond over their right shoulder, and Rigom's fixate will have a small orange diamond over their left shoulder.
+- Upon reaching 66% and 33% health, Samarog becomes invulnerable and charges into an alcove just outside the spike walls.
+- Guldhem and Rigom spawn and fixate on the furthest squad member from them. They refixate every 20s. Guldhem's fixate gains a yellow diamond over their right shoulder, and Rigom's fixate gains an orange diamond over their left shoulder.
 - Guldhem redirects all damage and conditions (every 1s) he takes to Rigom while he has Classic Misdirection (yellow shield) up. He regains this shield at 66% and 33%.
 - Once Rigom reaches 1% health, he will use Anguished Wail, a large aoe explosion, then heal to 100%. If Anguished Wail hits Samarog, Guldhem will lose the Classic Misdirection shield. Once Guldhem is defeated, Rigom can be killed normally.
 - If Guldhem and Rigom's shields overlap, they gain Strengthened Bond every 3s. Each stack gives Guldhem 10% increased outgoing damage and Rigom 100,000 increased max health.
