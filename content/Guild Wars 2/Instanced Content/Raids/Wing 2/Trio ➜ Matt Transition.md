@@ -1,7 +1,13 @@
 ---
 publish: true
 created: 2026-08-17T07:25:14.937+10:00
-modified: 2026-08-17T11:38:58.579+10:00
+modified: 2026-12-31T20:33:52.618+11:00
+---
+
+Bandits
+Deathsayer
+Battlemage
+
 ---
 
 **Trio Transitions**

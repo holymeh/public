@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-20T02:09:38.725+11:00
-modified: 2026-12-30T02:14:03.842+11:00
+modified: 2026-12-31T18:47:45.343+11:00
 ---
 
 **Health:** 35,981,456 (42,000,000 Challenge Mode)\
@@ -10,7 +10,7 @@ modified: 2026-12-30T02:14:03.842+11:00
 
 **Mechanics**
 
-- Prides and Greeds spawn when the encounter starts and from 40% boss health onwards. They walk towards the the Prisoner and explode upon reaching him. Prides deal 25% max health damage and Greeds deal 1% max health damage in the pre-phase and 2% max health damage after 40%. Both explosions strip aegis. Fear will cause the Prides to sprint, but other hard cc will not. Soft cc is very effective. Only one pride can spawn at once, so keeping it immobilised can be more effective than killing it.
+- Prides and Greeds spawn when the encounter starts and from 40% boss health onwards. They walk towards the the Prisoner and explode upon reaching him. Prides deal 25% max health damage and Greeds deal 1% max health damage in the pre-phase and 2% max health damage after 40%. Both explosions strip aegis. Stuns or fears with immobilise in combination can cause the Prides and Greeds to sprint. Soft cc is very effective. Only one pride can spawn at once, so keeping it immobilised can be more effective than killing it.
 - A random player is marked with a green circle, all players in it go to the Demonic Realm. In this realm all players gain a stack of '??' every 3s, each stack adds an additional 50 damage per second to the ?? attack. Players can break the chains to the north, east, south, and west while Deimos tries to knock them off the platform with a slow hammer swing telegraphed by an orange triangle AoE. Stability and Aegis both protect from this.
 - Saul skills:
   - Banner of the Unseen (30s recharge, 20s duration) - heals everyone within its radius for 5% of their max health every second. Cast on the furthest player (usually Soul Feast kiter).
